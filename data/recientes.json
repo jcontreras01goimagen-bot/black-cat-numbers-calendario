@@ -1,5 +1,40 @@
 [
   {
+    "fecha": "2026-12-28",
+    "horario": "Clásico",
+    "numero": "13609",
+    "multiplicador": "SI",
+    "concurso": 37162
+  },
+  {
+    "fecha": "2026-12-28",
+    "horario": "De las Siete",
+    "numero": "22423",
+    "multiplicador": "NO",
+    "concurso": 37161
+  },
+  {
+    "fecha": "2026-12-28",
+    "horario": "Extra",
+    "numero": "26425",
+    "multiplicador": "SI",
+    "concurso": 37160
+  },
+  {
+    "fecha": "2026-12-28",
+    "horario": "De las Tres",
+    "numero": "61666",
+    "multiplicador": "NO",
+    "concurso": 37159
+  },
+  {
+    "fecha": "2026-12-28",
+    "horario": "Mediodía",
+    "numero": "13960",
+    "multiplicador": "NO",
+    "concurso": 37158
+  },
+  {
     "fecha": "2026-12-27",
     "horario": "Clásico",
     "numero": "33648",
@@ -313,40 +348,5 @@
     "numero": "45776",
     "multiplicador": "NO",
     "concurso": 37113
-  },
-  {
-    "fecha": "2026-12-18",
-    "horario": "Clásico",
-    "numero": "69658",
-    "multiplicador": "NO",
-    "concurso": 37112
-  },
-  {
-    "fecha": "2026-12-18",
-    "horario": "De las Siete",
-    "numero": "10920",
-    "multiplicador": "NO",
-    "concurso": 37111
-  },
-  {
-    "fecha": "2026-12-18",
-    "horario": "Extra",
-    "numero": "98030",
-    "multiplicador": "SI",
-    "concurso": 37110
-  },
-  {
-    "fecha": "2026-12-18",
-    "horario": "De las Tres",
-    "numero": "33966",
-    "multiplicador": "NO",
-    "concurso": 37109
-  },
-  {
-    "fecha": "2026-12-18",
-    "horario": "Mediodía",
-    "numero": "94510",
-    "multiplicador": "NO",
-    "concurso": 37108
   }
 ]
